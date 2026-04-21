@@ -7,13 +7,11 @@
 
 📊 Data Scientist con Licenciatura en Estadística, enfocado en transformar datos complejos en insights claros y accionables que impulsen la toma de decisiones estratégicas y de negocio.
 
-Actualmente trabajo en Zurich Santander, donde desarrollo modelos de Machine Learning, automatizo procesos de reporting y construyo soluciones analíticas.
+Actualmente trabajo en Zurich Santander, donde automatizo procesos de reporting, construyo soluciones analíticas y desarrollo modelos de Machine Learning,
 
 - Automatización de dashboards y pipelines diarios de reporting.
-- Desarrollo de modelos de predicción de churn.
+- Desarrollo de modelos de predicción.
 - Participación en iniciativas de Speech Analytics basadas en IA.
-
-🧑‍💻 Además, trabajo de forma independiente brindando servicios de análisis de datos para instituciones de salud, creando dashboards, KPIs y soluciones automatizadas utilizando Power BI, Python e IA.
 
 🏀 En paralelo, desarrollo AURA Analytica, proyecto personal de ciencia de datos en basketball, donde aplico modelos de machine learning con Python para crear dashboards en Tableau.
 
