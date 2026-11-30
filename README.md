@@ -5,21 +5,17 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=800&center=true&vCenter=true&width=500&lines=Data+Scientist;Statistician;Machine+Learning+%26+Analytics" />
 </h3>
 
-📊 Data Scientist con Licenciatura en Estadística, enfocado en transformar datos complejos en insights claros y accionables que impulsen la toma de decisiones estratégicas y de negocio.
+I hold a bachelor’s degree in Statistics and have professional experience at Mercado Libre and Zurich Santander. My background combines quantitative training, data analysis, and the application of artificial intelligence to business problems.
 
-Actualmente trabajo en Zurich Santander, donde automatizo procesos de reporting, construyo soluciones analíticas y desarrollo modelos de Machine Learning,
+I currently work as a Fraud Intelligence & Regulations Analyst at Mercado Libre, contributing to fraud mitigation and business-focused AI initiatives. My career focuses on Data Analytics and Data Science, connecting statistical analysis and technology with business needs.
 
-- Automatización de dashboards y pipelines diarios de reporting.
-- Desarrollo de modelos de predicción.
-- Participación en iniciativas de Speech Analytics basadas en IA.
+Alongside my professional experience, I develop AURA Analytica, a personal project where I strengthen my technical skills and explore innovative approaches to working with data. I use sports as a testing ground for Python, PySpark, SQL, and statistics, leveraging Databricks to build data pipelines, machine learning models, and dashboards.
 
-🏀 En paralelo, desarrollo AURA Analytica, proyecto personal de ciencia de datos en basketball, donde aplico modelos de machine learning con Python para crear dashboards en Tableau.
+Through AURA, I share my approach to working with data—from collection and preparation to modeling, interpretation, and communicating results.
 
-Me considero una persona proactiva que se adapta de buena manera a distintos equipos de trabajo y comunica de forma clara y concreta ideas y resultados basados en datos, tanto a perfiles técnicos como no técnicos.
+Always open to discussing opportunities and exploring new professional challenges.
 
-🛠️ Stack tecnológico: Python, SQL, Power BI, Tableau, R, Machine Learning.
-
- 📫 Contacto: **maurobouzon458@gmail.com**
+ 📫 Contact: **maurobouzon458@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
